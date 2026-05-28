@@ -19,10 +19,14 @@ gcc khan.c -o khan
 ./khan
 
 ## Sample Input
-6 6
+
+```text
+6 
+6
 5 2
 5 0
 4 0
 4 1
 2 3
 3 1
+```
