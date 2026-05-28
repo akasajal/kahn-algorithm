@@ -15,8 +15,10 @@ Implementation of Kahn's BFS-based Topological Sorting Algorithm using Queue in 
 - VS Code
 
 ## How to Run
+```bash
 gcc khan.c -o khan
 ./khan
+```
 
 ## Sample Input
 
